@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        store: [MOTORKRAFT, B, F, G, R, T, Z]
+        store: [Z]
     steps:
       - uses: actions/checkout@v3
       - uses: actions/setup-python@v4
